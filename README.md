@@ -12,10 +12,6 @@ A cutting-edge AI-powered dance generation platform that analyzes text emotions 
 - Responsive Design: Optimized for all devices with futuristic UI
 - Intensity Prediction: SVR model for emotion intensity scoring
 
-## Live Project
-
-**DanceAI:** [App Deployment](https://dancingai.netlify.app)
-
 ## Deployment Details
 
 - **Frontend** is deployed on Netlify. The code is in the `frontend/` folder and uses React with React Three Fiber for 3D rendering. The environment variable `REACT_APP_API_URL` is set to point to the backend Render URL.
